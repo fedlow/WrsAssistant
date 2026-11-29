@@ -1,0 +1,3 @@
+ru.wrsassistant:string/app_name = 0x7f010001
+ru.wrsassistant:xml/accessibility_service_config = 0x7f020000
+ru.wrsassistant:string/accessibility_description = 0x7f010000

@@ -1,0 +1,71 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:1:1-27:12
+INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:1:1-27:12
+INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:1:1-27:12
+INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:1:1-27:12
+	package
+		INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:2:5-26:19
+INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:2:5-26:19
+	android:extractNativeLibs
+		INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:5:9-35
+	android:label
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:4:9-41
+	android:allowBackup
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:3:9-36
+activity#ru.wrsassistant.MainActivity
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:6:9-13:20
+	android:exported
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:8:13-36
+	android:name
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:7:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:9:13-12:29
+action#android.intent.action.MAIN
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:10:17-68
+	android:name
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:10:25-66
+category#android.intent.category.LAUNCHER
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:11:17-76
+	android:name
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:11:27-74
+service#ru.wrsassistant.WrsAccessibilityService
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:14:9-25:19
+	android:label
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:18:13-45
+	android:exported
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:17:13-36
+	android:permission
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:16:13-79
+	android:name
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:15:13-52
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:19:13-21:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:20:17-92
+	android:name
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:20:25-89
+meta-data#android.accessibilityservice
+ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:22:13-24:72
+	android:resource
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:24:17-69
+	android:name
+		ADDED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml:23:17-60
+uses-sdk
+INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
+INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\WRSAssistantAndroid_Project\WRSAssistantAndroid\app\src\main\AndroidManifest.xml
